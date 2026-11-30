@@ -38,3 +38,6 @@ To simulate real-world insurance claims processing:
 4. **LLM Experimentation** — Test different LLMs through API calls and local inference.
 5. **Evaluation and Trade-offs** — Evaluate response quality, accuracy, latency and cost.
 6. **Model Selection** — Select the most suitable LLM for each task based on experimental findings.
+
+## Development Methodology
+1. Using Pydantic classes to validate and enforce structured, predictable outputs from LLMs instead of unstructured text.
